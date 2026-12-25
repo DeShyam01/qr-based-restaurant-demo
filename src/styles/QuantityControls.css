@@ -1,0 +1,55 @@
+.qtyControls {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 96px;
+    height: 36px;
+    padding: 0 4px;
+    border-radius: 8px;
+    border: 1px solid #d9d9d9;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    user-select: none;
+}
+
+.qtyControls__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: none;
+    border-radius: 6px;
+    background-color: transparent;
+    color: #16a34a;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.qtyControls__btn:hover {
+    background-color: #f0fdf4;
+}
+
+.qtyControls__btn:active {
+    transform: scale(0.92);
+    background-color: #dcfce7;
+}
+
+.qtyControls__btn:focus-visible {
+    outline: 2px solid #16a34a;
+    outline-offset: 1px;
+}
+
+.qtyControls__count {
+    min-width: 24px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1f2937;
+    font-variant-numeric: tabular-nums;
+}
